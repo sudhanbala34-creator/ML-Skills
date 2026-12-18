@@ -27,3 +27,36 @@ To predict sales using Simple Linear Regression with the Superstore dataset.
 
 ## Conclusion
 Successfully implemented a Linear Regression model to predict sales using Python and Scikit-learn.
+
+
+
+# WEEK 2
+# Customer Churn Prediction
+
+This project predicts whether a customer will leave a company or continue using its services using Logistic Regression.
+
+## Dataset
+Telco Customer Churn Dataset from Kaggle.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Jupyter Notebook
+
+## Features
+- Tenure
+- MonthlyCharges
+- TotalCharges
+- Contract
+- InternetService
+
+## Model
+Logistic Regression
+
+## Train-Test Split
+80% Training Data and 20% Testing Data.
+
+## Conclusion
+Successfully implemented a Logistic Regression model to predict customer churn and calculate model accuracy.
